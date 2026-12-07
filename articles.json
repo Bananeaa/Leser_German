@@ -1,200 +1,216 @@
 [
   {
-    "id": "gr-nen-parteitag-mit-hochgesteckten-zielen-ins-n-c",
-    "title": "Grünen-Parteitag: Mit hochgesteckten Zielen ins nächste Jahr",
-    "date": "2026-12-06",
+    "id": "ard-umfrage-leichte-verschiebung-nach-rechts",
+    "title": "ARD-Umfrage: Leichte Verschiebung nach rechts",
+    "date": "2026-12-07",
     "level": "A2",
     "tag": "Inland",
-    "desc": "Für weitere zwei Jahre stehen Banaszak und Brantner an der Grünen-Spitze. Für das kommende Jahr hat sich die Partei selb",
+    "desc": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau ",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/gruene-parteitag-290.html",
+    "url": "https://www.tagesschau.de/inland/deutschlandtrend/ard-umfrage-parteienspektrum-100.html",
     "paragraphs": [
       {
-        "de": "Die Partei 'Die Grünen' hat ihre Chefs gewählt. Franziska Brantner und Felix Banaszak bleiben die Leiter der Partei. Beide haben mehr als 80 Prozent der Stimmen bekommen.",
-        "en": "The party 'The Greens' has elected its leaders. Franziska Brantner and Felix Banaszak remain the heads of the party. Both received more than 80 percent of the votes."
+        "de": "Die Deutschen nehmen das Parteienspektrum im Land zunehmend polarisiert wahr. Sich selbst verorten sie im Schnitt genau in der Mitte, wie eine repräsentative Umfrage im Auftrag der ARD zeigt. Das war zuletzt noch anders.",
+        "en": ""
       },
       {
-        "de": "Die Grünen haben große Pläne für die Zukunft. Sie wollen nicht nur für die Umwelt da sein. Die Partei möchte auch gute Politik für die Wirtschaft und die Arbeiter machen.",
-        "en": "The Greens have big plans for the future. They do not only want to be there for the environment. The party also wants to make good policy for the economy and workers."
+        "de": "Die Wahlberechtigten in Deutschland ordnen sich im Durchschnitt genau in der Mitte des politischen Spektrums ein. 57 Prozent der Befragten sehen sich selbst in der politischen Mitte, jeweils 18 Prozent im linken oder rechten Bereich des Spektrums. Das ist das Ergebnis einer repräsentativen Studie , die Infratest dimap im Auftrag der ARD Anfang Dezember durchgeführt hat. Bei den vorangegangenen Befragungen hatte der Durchschnitt der Befragten links der Mitte gelegen. In der Gesellschaft gibt es also bei der politischen Einordnung eine leichte Verschiebung nach rechts.",
+        "en": ""
       },
       {
-        "de": "Die Parteichefs wollen mit vielen Bürgern sprechen. Felix Banaszak besucht dafür Dörfer und Städte in Deutschland. Er spricht auch mit Menschen, die mit der Politik unzufrieden sind.",
-        "en": "The party leaders want to talk to many citizens. Felix Banaszak is visiting villages and cities in Germany for this. He also talks to people who are dissatisfied with politics."
+        "de": "Die Befragung macht auch die zunehmende Polarisierung des Parteienspektrums deutlich. Die AfD wird etwas weiter rechts eingeordnet als zuletzt, die Linke etwas weiter links. Bei den übrigen Parteien sehen die Befragten nur geringe Verschiebungen.",
+        "en": ""
       },
       {
-        "de": "Das letzte Jahr war für die Grünen sehr erfolgreich. Sie haben wichtige Wahlen in Baden-Württemberg und München gewonnen. In ganz Deutschland haben sie in Umfragen aber nur etwa 16 Prozent.",
-        "en": "The last year was very successful for the Greens. They won important elections in Baden-Württemberg and Munich. However, across Germany, they only have about 16 percent in polls."
+        "de": "Dass AfD-Kandidat Siegmund zum Ministerpräsidenten von Sachsen-Anhalt gewählt werden könnte, hat Gründe. mehr",
+        "en": ""
       },
       {
-        "de": "Die Grünen wollen noch mehr Wähler in Deutschland überzeugen. Sie möchten eine starke Kraft in der Mitte der Politik werden. Das ist eine große Aufgabe für die nächste Zeit.",
-        "en": "The Greens want to convince even more voters in Germany. They would like to become a strong force in the center of politics. That is a big task for the coming time."
+        "de": "Die Befragten wurden gebeten, auch ihre persönliche politische Einstellung auf einer Skala von 0 (ganz links) bis 10 (ganz rechts) anzugeben. Der Durchschnittswert bei 1.426 Befragten liegt bei 5,0 und damit exakt in der Mitte. Bei der letzten Befragung 2023 war er mit 4,8 noch leicht im linken Spektrum.",
+        "en": ""
+      },
+      {
+        "de": "Infratest dimap erhebt diese Daten für die ARD seit 2014. Nach einem Startwert von 4,4 lag die Selbsteinstufung von 2015 bis 2018 deutlich links der Mitte. 2019 gab es mit 4,7 die erste Verschiebung nach rechts zur Mitte hin. Aktuell setzt sich also ein Trend fort, der nach 2018 begonnen hat.",
+        "en": ""
       }
     ]
   },
   {
-    "id": "streit-ber-umgang-mit-der-afd-bsw-vize-kehren-part",
-    "title": "Streit über Umgang mit der AfD: BSW-Vize kehren Partei den Rücken",
-    "date": "2026-12-06",
+    "id": "entscheidung-bei-audi-neckarsulm-bleibt-es-k-nnten",
+    "title": "Entscheidung bei Audi: Neckarsulm bleibt - es könnten aber viele Jobs wegfallen",
+    "date": "2026-12-07",
+    "level": "A2",
+    "tag": "Wirtschaft",
+    "desc": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden ",
+    "source": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wirtschaft/unternehmen/audi-286.html",
+    "paragraphs": [
+      {
+        "de": "Das Audi-Werk in Neckarsulm soll bleiben, sofern die Kosten dort sinken. Die Pläne für ein neues Werk in den USA wurden vom Aufsichtsrat abgesegnet. Der Betriebsrat befürchtet, dass in Deutschland bis zu 12.500 weitere Jobs wegfallen.",
+        "en": ""
+      },
+      {
+        "de": "Der Audi-Aufsichtsrat hat sich hinter die Pläne für ein Werk in den USA gestellt und eröffnet eine Perspektive für Neckarsulm - doch die dafür nötigen Sparpläne könnten laut Arbeitnehmervertretern Tausende Jobs kosten. Einem Informationsblatt von IG Metall und Betriebsrat zufolge gibt es eine drastische Forderungsliste des Unternehmens.",
+        "en": ""
+      },
+      {
+        "de": "Dabei gehe es unter anderem um den Abbau von bis zu 12.500 weiteren Arbeitsplätzen in Deutschland - zusätzlich zu den bereits angekündigten 7.500 Stellenstreichungen. Daneben sind nach Angaben des Betriebsrats massive Einschnitte bei den Einkommen geplant, Auszubildende sollten nicht mehr übernommen werden. Der Betriebsrat spricht von einer \"Operation Kahlschlag\", die geplant sei. Ein Sprecher von Audi wollte die Angaben des Betriebsrats nicht kommentieren.",
+        "en": ""
+      },
+      {
+        "de": "Bei VW starten kommende Woche die Tarifgespräche. Konzernchef Blume formuliert im NDR seine Erwartungen. mehr",
+        "en": ""
+      },
+      {
+        "de": "Am Standort Neckarsulm will Audi allerdings auch in den 2030er-Jahren Autos bauen. Das Werk in Baden-Württemberg galt als eines derjenigen, die im Zuge der Sparmaßnahmen geschlossen werden könnten. Die Unternehmensleitung und die Arbeitnehmervertretung hätten sich auf Eckpunkte für die Nachbelegung des Standorts mit einem elektrischen Volumenmodell geeinigt, teilte Audi mit. Es geht also um ein E-Auto, das in hoher Stückzahl produziert wird. Welches Modell das sein könnte, ist nicht bekannt.",
+        "en": ""
+      },
+      {
+        "de": "Voraussetzung sei eine \"erhebliche und dauerhafte Senkung der Fertigungs- und Arbeitskosten\", erklärte Audi. Die Verhandlungen darüber sollen nun folgen.",
+        "en": ""
+      }
+    ]
+  },
+  {
+    "id": "bangladesch-kehrt-ex-premier-hasina-zur-ck-aus-dem",
+    "title": "Bangladesch: Kehrt Ex-Premier Hasina zurück aus dem Exil?",
+    "date": "2026-12-07",
+    "level": "A2",
+    "tag": "Ausland",
+    "desc": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zu",
+    "source": "tagesschau.de",
+    "url": "https://www.tagesschau.de/ausland/asien/bangladesch-hasina-rueckkehr-100.html",
+    "paragraphs": [
+      {
+        "de": "2024 floh Bangladeschs autokratische Premierministerin Hasina nach Indien. Nun will sie bis Jahresende in ihre Heimat zurückkehren, was bereits zu Protesten führt. Setzt sie ihre Pläne um, obwohl sie zum Tode verurteilt wurde?",
+        "en": ""
+      },
+      {
+        "de": "Seitdem die gestürzte Regierungschefin von Bangladesch, Sheikh Hasina, ihre Rückkehr aus dem indischen Exil angekündigt hat, kommt es immer wieder zu Ausschreitungen in dem südasiatischen Land. Ihre Anhänger setzen Häuser in Brand, beschädigen Fahrzeuge und blockieren wichtige Fernstraßen.",
+        "en": ""
+      },
+      {
+        "de": "Inzwischen hat Hasina ihre ursprünglich für den 16. Dezember angekündigte Heimkehr verschoben - nun will sie bis zum Jahresende zurückkehren. Das teilte sie in einer Audiobotschaft den Anhängern ihrer Partei Awami League mit. Als Grund nannte sie fehlende Flugverbindungen.",
+        "en": ""
+      },
+      {
+        "de": "Hasinas angekündigte Heimkehr sei politisch hochbrisant, sagt Thomas Kean von der International Crisis Group. Schon die Wahl des ursprünglichen Datums sei kein Zufall gewesen: Es ist der Jahrestag des Sieges über Pakistan 1971 und damit Gründungstag von Bangladesch.",
+        "en": ""
+      },
+      {
+        "de": "Die 2024 gestürzte Premierministerin wird weiterhin von Anhängern ihrer inzwischen verbotenen Partei Awami League unterstützt (Foto vom 29.11.2026).",
+        "en": ""
+      },
+      {
+        "de": "\"Ob sie tatsächlich zurückkehren wird? Ich halte das für äußerst unwahrscheinlich\", sagt Kean. \"Und ich habe den Eindruck, dass die Regierung ihre Rückkehr nicht möchte. Für die Regierung in Dhaka wäre ihre Rückkehr eine massive Destabilisierung des Landes.\"",
+        "en": ""
+      }
+    ]
+  },
+  {
+    "id": "marktbericht-dax-ger-t-aus-dem-tritt",
+    "title": "Marktbericht: DAX gerät aus dem Tritt",
+    "date": "2026-12-07",
+    "level": "A2",
+    "tag": "Wirtschaft",
+    "desc": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr ",
+    "source": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-dax-bitcoin-fed-zinsentscheid-100.html",
+    "paragraphs": [
+      {
+        "de": "Neue Sorgen um Nvidia hielten die Märkte zu Wochenbeginn auf Trab. Der DAX konnte sich nach vier Gewinntagen nicht mehr im Plus halten. Zunehmend rückt auch die Geldpolitik wieder in den Fokus.",
+        "en": ""
+      },
+      {
+        "de": "Am Ende waren die Sorgen um die Techbranche dann doch zu groß. Der DAX, der es zeitweise ins Plus geschafft hatte, ging mit einem Minus von 0,45 Prozent auf 25.799 Punkte aus dem Handel.",
+        "en": ""
+      },
+      {
+        "de": "Am vergangenen Freitag hatte der deutsche Leitindex noch 0,4 Prozent auf 25.917 Punkte gewonnen . Damit legte er auf Wochensicht fast zwei Prozent zu und verbuchte die zweite Gewinnwoche in Folge.",
+        "en": ""
+      },
+      {
+        "de": "Auch die Technologiewerte in den USA stehen weiter unter Druck. Im frühen Geschäft verliert der Nasdaq 100 rund 1,7 Prozent. Grund sind vor allem die Entwicklungen bei Nvidia. Zudem reagierten Anlegerinnen und Anleger enttäuscht auf das Ende der Kooperationsgespräche zwischen Tesla und SpaceX.",
+        "en": ""
+      },
+      {
+        "de": "Vor allem aber sind Anlegerinnen und Anleger verunsichert, weil sich der vollständige Quartalsbericht von Nvidia verzögert. Die Unterlagen hätten regulär bis Freitag veröffentlicht werden müssen. Es gibt aber noch eine reguläre fünftägige Nachfrist bis Mittwoch, die der Chipkonzern einhalten will.",
+        "en": ""
+      },
+      {
+        "de": "Nvidia verwies auf \"wesentliche Schwächen in den internen Kontrollen der Finanzberichterstattung\". Deshalb sei weitere Arbeit an der Bilanz notwendig. Untersucht wird nun auch die Beziehung des ehemaligen Nvidia-Vertriebschefs zu einer ehemaligen Managerin des Kunden Supermicro. Das lastet auf dem Vertrauen der Anleger in den KI-Sektor - und darüber hinaus.",
+        "en": ""
+      }
+    ]
+  },
+  {
+    "id": "glatteis-sorgt-in-deutschland-f-r-unf-lle-und-st-r",
+    "title": "Glatteis sorgt in Deutschland für Unfälle und Stürze",
+    "date": "2026-12-07",
     "level": "A2",
     "tag": "Inland",
-    "desc": "Wie hält es das BSW mit der AfD? Diese Frage spaltet die Partei. Nun sind weitere hochrangige Mitglieder ausgetreten. Si",
+    "desc": "Verkehrsunfälle auf glatten Straßen und Stürze von Fußgängern: Der Deutsche Wetterdienst mahnt in einigen Teilen Deutsch",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/bsw-austritte-104.html",
+    "url": "https://www.tagesschau.de/inland/gesellschaft/glaette-strassen-100.html",
     "paragraphs": [
       {
-        "de": "Wie hält es das BSW mit der AfD? Diese Frage spaltet die Partei. Nun sind weitere hochrangige Mitglieder ausgetreten. Sie sehen unter der Parteigründerin Wagenknecht eine politische Verschiebung nach rechts.",
+        "de": "Verkehrsunfälle auf glatten Straßen und Stürze von Fußgängern: Der Deutsche Wetterdienst mahnt in einigen Teilen Deutschlands zur Vorsicht, weil Regen und Schnee auf gefrorene Böden fallen kann.",
         "en": ""
       },
       {
-        "de": "Der Streit im BSW über den Umgang mit der AfD zieht weitere Parteiaustritte nach sich. Nachdem die beiden Großspender Lotte Salingré und Thomas Stanger aus Mecklenburg-Vorpommern bereits angekündigt hatten, dem BSW den Rücken zu kehren, verkünden jetzt vier bisherige stellvertretende Parteivorsitzende öffentlich und \"mit sofortiger Wirkung\" ihren Austritt.",
+        "de": "Ein Wintereinbruch hat in Deutschland für zahlreiche Unfälle gesorgt. In Brandenburg wurde die Polizei zu zahlreichen Unfällen auf glatten Straßen gerufen - mehrere Menschen wurden verletzt. Im Landkreis Oberhavel fuhr ein 48-Jähriger auf der A24 auf einen Lkw auf und verletzte sich dabei. Ebenfalls im Landkreis Oberhavel kam ein 40 Jahre alter Autofahrer auf der A10 von der Fahrbahn ab. Er wurde verletzt und kam ins Krankenhaus.",
         "en": ""
       },
       {
-        "de": "In einem Gastbeitrag auf dem Portal t-online begründen die BSW-Gründungsmitglieder Christian Leye, Amid Rabieh, Ralph Suikat und Jessica Tatti ihre Entscheidung mit einer politischen Verschiebung nach rechts, die von der Parteiführung weiter vorangetrieben werde.",
+        "de": "In Cottbus kippte nach Polizeiangaben ein Streufahrzeug um und musste geborgen werden. Beim Zusammenstoß zweier Linienbusse wurde niemand verletzt.",
         "en": ""
       },
       {
-        "de": "Unter der Parteigründerin Sahra Wagenknecht gebe es eine \"Lagerbildung mit der AfD\". Diese Entwicklung sei falsch und \"wird das BSW in die politische Bedeutungslosigkeit führen\". Daher hätten sie sich \"schweren Herzens entschieden, das BSW zu verlassen\". Weiter schreiben sie zur AfD: \"Eine solche Partei kann nur ein politischer Gegner sein.\"",
+        "de": "Allgemein kam es vor allem im Osten Deutschlands witterungsbedingt zu Glätte-Unfällen. Die Feuerwehr in Dresden meldete bis zum Vormittag rund 60 Einsätze und hat deshalb ihr Personal aufgestockt. Meist ging es dabei um Verkehrsunfälle oder um Menschen, die wegen der Glätte gestürzt seien, sagte ein Sprecher. Die Notaufnahme der Kliniken sei ausgelastet. Da die Zahl der Rettungswagen nicht ausreiche, sei man mit benachbarten Landkreisen im Austausch.",
         "en": ""
       },
       {
-        "de": "Das BSW berät in Dresden über seinen künftigen Kurs. Dabei geht es auch um den Umgang mit der AfD. mehr",
+        "de": "Im Landkreis Mittelsachsen wurde ein Mann bei einem Autounfall schwer verletzt. Der 28-Jährige war auf glatter Fahrbahn in einer Kurve von der Straße abgekommen und gegen einen Baum geprallt, wie der MDR berichtet.",
         "en": ""
       },
       {
-        "de": "Wagenknecht streitet die Punkte teilweise ab. \"Die Austritte sind deshalb besonders bedauerlich, weil es die in der Austrittserklärung angesprochenen Differenzen so nicht gab\", sagte die BSW-Gründerin der Nachrichtenagentur dpa. \"Selbstverständlich sind alle konkurrierenden Parteien, auch die AfD, unsere politischen Gegner.\" Darauf habe sie bereits mehrmals hingewiesen.",
+        "de": "Spiegelglatte Straßen behindern am Montag den Verkehr in Sachsen. Besonders betroffen waren die Regionen um Dresden und Chemnitz. In der Landeshauptstadt wurde der Rettungsdienst aufgestockt. mdr",
         "en": ""
       }
     ]
   },
   {
-    "id": "libanon-warum-sich-der-machtkampf-mit-der-hisbolla",
-    "title": "Libanon: Warum sich der Machtkampf mit der Hisbollah zuspitzt",
-    "date": "2026-12-06",
+    "id": "schauspielerin-sandra-h-ller-ist-f-r-zwei-golden-g",
+    "title": "Schauspielerin Sandra Hüller ist für zwei Golden Globes nominiert",
+    "date": "2026-12-07",
     "level": "A2",
-    "tag": "Ausland",
-    "desc": "Die Regierung in Beirut verschärft ihren Kurs gegenüber der proiranischen Hisbollah-Miliz. Die reagiert zunehmend mit Ge",
+    "tag": "Kultur",
+    "desc": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deu",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/ausland/asien/libanon-hisbollah-ausschreitungen-100.html",
+    "url": "https://www.tagesschau.de/kultur/golden-globes-nominierungen-104.html",
     "paragraphs": [
       {
-        "de": "Im Libanon gibt es großen Streit zwischen der Regierung und der Gruppe Hisbollah. Seit Tagen protestieren viele Anhänger der Hisbollah in der Hauptstadt Beirut. Dabei gab es Gewalt, und über 80 Polizisten sowie viele Demonstranten wurden verletzt.",
-        "en": "In Lebanon, there is a major conflict between the government and the group Hezbollah. For days, many Hezbollah supporters have been protesting in the capital city of Beirut. Violence occurred, and more than 80 police officers as well as many protesters were injured."
-      },
-      {
-        "de": "Regierungschef Nawaf Salam verurteilte die Gewalt bei den Protesten scharf. Er sagte, diese Angriffe sind keine friedlichen Demonstrationen mehr. Zuvor hatte die Regierung entschieden, härter gegen den Schmuggel von Waffen vorzugehen.",
-        "en": "Prime Minister Nawaf Salam sharply condemned the violence at the protests. He said that these attacks are no longer peaceful demonstrations. Previously, the government had decided to take stricter legal action against arms smuggling."
-      },
-      {
-        "de": "Laut Salam haben viele Bürger große Angst vor neuen Anschlägen. Die Sicherheitskräfte finden jede Woche Sprengstoff, der aus Syrien ins Land gebracht wird. Die Regierung möchte die Sicherheit im Libanon schützen.",
-        "en": "According to Salam, many citizens are very afraid of new attacks. Security forces find explosives every week that are brought into the country from Syria. The government wants to protect security in Lebanon."
-      },
-      {
-        "de": "Der Anführer der Hisbollah, Naim Qassem, kritisierte die Regierung sehr stark. Er behauptet, die Regierung arbeitet für die USA und will die Hisbollah zerstören. Aus diesem Grund will die Miliz ihre Waffen auf keinen Fall abgeben.",
-        "en": "The leader of Hezbollah, Naim Qassem, strongly criticized the government. He claims the government is working for the US and wants to destroy Hezbollah. For this reason, the militia refuses to give up its weapons."
-      },
-      {
-        "de": "Die Hisbollah sagt, sie braucht die Waffen zum Schutz gegen das israelische Militär. Israel hält derzeit ein Gebiet im Süden des Libanon besetzt. Die libanesische Regierung versucht, diesen Konflikt durch Gespräche zu beenden.",
-        "en": "Hezbollah says it needs the weapons for protection against the Israeli military. Israel currently occupies an area in southern Lebanon. The Lebanese government is trying to end this conflict through talks."
-      }
-    ]
-  },
-  {
-    "id": "seeleute-im-persischen-golf-keine-aussicht-auf-hei",
-    "title": "Seeleute im Persischen Golf: Keine Aussicht auf Heimkehr",
-    "date": "2026-12-06",
-    "level": "A2",
-    "tag": "Ausland",
-    "desc": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreis",
-    "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/ausland/asien/hormus-lage-seeleute-100.html",
-    "paragraphs": [
-      {
-        "de": "Tausende Seeleute sitzen nach wie vor auf Schiffen im Persischen Golf fest. Ihre Versorgung ist schwierig, eine Heimreise kaum möglich - und bei vielen sind die Arbeitsverträge ausgelaufen. Wie gehen sie damit um?",
+        "de": "Gleich in zwei Kategorien wurde die deutsche Schauspielerin Hüller für den Golden Globe nominiert. Auch ein weiterer Deutscher hat Chancen auf die Auszeichnung. Als Topfavorit geht das Helden-Epos \"The Odyssee\" ins Rennen.",
         "en": ""
       },
       {
-        "de": "\"Achtung, an alle Schiffe, Achtung!\" - als dieser Funkspruch im März über die Decks der Schiffe im Persischen Golf schallte, wussten viele Seeleute: Jetzt wird es ernst. \"Ab sofort ist die Fahrt durch die Straße von Hormus verboten!\", schepperte es aus den Lautsprechern.",
+        "de": "Die Schauspielerin Sandra Hüller hat im kommenden Januar gleich zwei Chancen auf einen Golden Globe. Die Jury des berühmten Film- und Fernsehpreises schrieb sie gleich doppelt auf die \"Shortlist\", die heute in Los Angeles präsentiert wurde.",
         "en": ""
       },
       {
-        "de": "Die Straße von Hormus war blockiert, Iran - von den USA und Israel angegriffen - antwortete mit heftigem Beschuss Richtung Golfstaaten. Schiffe wurden getroffen, Seeminen lauerten in der Meerenge, die internationale Schifffahrt stand still.",
+        "de": "In der Kategorie \"weibliche Hauptrolle\" kann sich die deutsche Schauspielerin Hoffnungen auf den Preis machen. Hüller ist dort für ihre Rolle im Historiendrama \"Rose\" des Österreichers Markus Schleinzer nominiert. Darin spielt sie eine Frau, die sich im 17. Jahrhundert als Mann ausgibt und gegen gesellschaftliche Zwänge aufbegehrt.",
         "en": ""
       },
       {
-        "de": "Die Sicherheitslage in der Straße von Hormus bleibt angespannt. Etwa 6.000 Seeleute sind davon betroffen. mehr",
+        "de": "Außerdem ist Hüller für ihre Rolle als Erika Mann, Tochter des Schriftstellers Thomas Mann, im Film \"Vaterland\" des polnischen Regisseurs Pawel Pawlikowski in der Kategorie \"beste Nebendarstellerin\" im Rennen um eine Trophäe.",
         "en": ""
       },
       {
-        "de": "\"Das war eine schlimme Erfahrung\", erinnert sich Fady, ein junger Seemann. \"Ich war an Bord eines Schiffes, als der Krieg begann, und wir wussten nicht, was als nächstes geschieht.\"",
+        "de": "Sandra Hüller wohnt in Leipzig, doch ihre Filme verzaubern die Welt. Der Internet-Hit des Jahres: Sie singt \"Sign of the times\" in \"Der Astronaut\" brisant",
         "en": ""
       },
       {
-        "de": "Fady stammt aus Ägypten, seit Jahren fährt der junge Mann aus Kairo international zur See und ist am Golf im Einsatz. Die Eskalation rund um die Straße von Hormus erlebte er auf einem Schiff, in der Meerenge. \"Wir wussten nicht: Wo können wir hin, wo ist es sicher? Wir waren ja mitten auf dem Meer. Kommen wir überhaupt heile wieder nach Hause?\"",
-        "en": ""
-      }
-    ]
-  },
-  {
-    "id": "gem-lde-von-tv-maler-bob-ross-versteigert",
-    "title": "Gemälde von TV-Maler Bob Ross versteigert",
-    "date": "2026-12-06",
-    "level": "A2",
-    "tag": "Ausland",
-    "desc": "Der US-Amerikaner Bob Ross begeisterte mit seinem Malkurs im Fernsehen Millionen Menschen. Nun wurde ein Bild aus der Se",
-    "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/ausland/usa-bob-ross-bild-versteigert-tv-100.html",
-    "paragraphs": [
-      {
-        "de": "Bob Ross war ein sehr bekannter Maler aus den USA. Im Fernsehen zeigte er vielen Menschen, wie man malt. Jetzt wurde ein Bild von ihm in München verkauft.",
-        "en": "Bob Ross was a very well-known painter from the USA. On television, he showed many people how to paint. Now, a painting of his has been sold in Munich."
-      },
-      {
-        "de": "Das Bild heißt „Mountain Splendor“ und zeigt schöne Berge, Bäume und einen See. Bob Ross hat es im Jahr 1986 direkt in seiner Sendung gemalt. Ein Käufer bezahlte dafür 413.000 Euro.",
-        "en": "The painting is called \"Mountain Splendor\" and shows beautiful mountains, trees, and a lake. Bob Ross painted it directly on his show in 1986. A buyer paid 413,000 euros for it."
-      },
-      {
-        "de": "Das Geld aus dem Verkauf hilft öffentlichen Fernsehsendern in den USA. Diese Sender bekommen aktuell weniger Unterstützung vom Staat. Die Spende ist deshalb sehr wichtig für sie.",
-        "en": "The money from the sale helps public television stations in the USA. These stations currently receive less support from the government. The donation is therefore very important for them."
-      },
-      {
-        "de": "Bob Ross starb schon im Jahr 1995. Aber noch heute lieben Millionen Menschen auf der ganzen Welt seine Bilder. Er machte das Malen für viele Menschen einfach und populär.",
-        "en": "Bob Ross died back in 1995. But even today, millions of people all over the world love his paintings. He made painting simple and popular for many people."
-      }
-    ]
-  },
-  {
-    "id": "israelische-armee-t-tet-milit-rchef-der-hamas-im-g",
-    "title": "Israelische Armee tötet Militärchef der Hamas im Gazastreifen",
-    "date": "2026-12-06",
-    "level": "A2",
-    "tag": "Ausland",
-    "desc": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das i",
-    "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/ausland/asien/hamas-militaerchef-tot-100.html",
-    "paragraphs": [
-      {
-        "de": "Er war der fünfte Militärchef seit dem Hamas-Überfall auf Israel vor gut drei Jahren. In der Nacht auf Sonntag hat das israelische Militär nun auch Nafez Sabih getötet.",
-        "en": ""
-      },
-      {
-        "de": "Seit dem Großangriff der Hamas auf Israel im Oktober 2023 hat die israelische Armee zahlreiche Führungskräfte der islamistischen Terrororganisation getötet . Jetzt wurde der Chef des militärischen Flügels im Gazastreifen \"ausgeschaltet\", wie das Militär und der Inlandsgeheimdienst Schin Bet mitgeteilt haben.",
-        "en": ""
-      },
-      {
-        "de": "Nafez Sabih sei bei einem Luftangriff in der Stadt Gaza getötet worden. Er habe in den vergangenen Jahren verschiedene Schlüsselpositionen innerhalb der Terrororganisation innegehabt. Unter anderem sei er Geheimdienstchef der Hamas gewesen.",
-        "en": ""
-      },
-      {
-        "de": "Hamas-Sprecher Bassem Naim bestätigte den Tod in einem Beitrag auf der Plattform X und bezeichnete ihn als \"schwere Tragödie\". Die Nachrichtenagentur Reuters meldet mit Verweis auf Insider der Terrororganisation, dass auch ein weiterer ranghoher Hamas-Funktionär, Malek Schubair, getötet worden sei.",
-        "en": ""
-      },
-      {
-        "de": "Insgesamt sechs Menschen kamen nach Angaben von Anwohnern, Sanitätern und dem von der Hamas kontrollierten Gesundheitsministerium in Gaza bei dem Angriff ums Leben, darunter zwei Kinder. Zwölf weitere Menschen seien verletzt worden. Augenzeugen in Gaza-Stadt sagten, der Angriff habe ein Wohnhaus getroffen.",
-        "en": ""
-      },
-      {
-        "de": "Das israelische Militär teilte auf eine Reuters-Anfrage zu den Berichten über weitere Todesopfer einschließlich der beiden Minderjährigen mit, es seien Maßnahmen ergriffen worden, um Schäden für Zivilisten zu minimieren.",
+        "de": "Als Topfavorit mit neun Nominierungen gilt der Film \"The Odyssee\" von Christopher Nolan. Das Helden-Epos ist unter anderem in den Kategorien \"Drama\" und \"Regie\" nominiert. Auch Hauptdarsteller Matt Damon und die Nebenrollen von John Leguizamo, Anne Hathaway und Samantha Morton stehen auf der \"Shortlist\".",
         "en": ""
       }
     ]
