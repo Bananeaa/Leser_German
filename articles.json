@@ -1,205 +1,201 @@
 [
   {
-    "id": "anh-rung-zum-nvidia-skandal-us-handelsminister-lut",
-    "title": "Anhörung zum Nvidia-Skandal: US-Handelsminister Lutnick vor US-Kongress",
-    "date": "2026-12-17",
+    "id": "bundesbank-erwartet-anhaltendes-wirtschaftswachstu",
+    "title": "Bundesbank erwartet anhaltendes Wirtschaftswachstum bis 2029",
+    "date": "2026-12-18",
     "level": "A2",
-    "tag": "Ausland",
-    "desc": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstma",
+    "tag": "Wirtschaft",
+    "desc": "Die deutsche Wirtschaft dürfte in den kommenden Jahren moderat wachsen. Die Bundesbank erwartet durch staatliche Investi",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/ausland/amerika/nvidia-lutnick-kongress-100.html",
+    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/bundesbank-wachstum-bip-deutschland-100.html",
     "paragraphs": [
       {
-        "de": "Die Affäre rund um den Chip-Hersteller Nvidia ist heute Thema im US-Kongress. Mit US-Handelsminister Lutnick wird erstmals auch ein Mitglied der Trump-Administration öffentlich verhört. Unter Eid und via Livestream.",
-        "en": ""
+        "de": "Die Deutsche Bundesbank hat gute Nachrichten für Deutschland. Die Wirtschaft soll in den nächsten Jahren langsam wachsen. Experten erwarten bis zum Jahr 2029 jedes Jahr etwa ein Prozent Wachstum.",
+        "en": "The German Bundesbank has good news for Germany. The economy is expected to grow slowly over the next few years. Experts expect growth of about one percent each year until 2029."
       },
       {
-        "de": "Der US-Handelsminister Howard Lutnick ist heute der einzige Zeuge, der vor dem Bankenausschuss im Senat befragt wird. Für den republikanischen US-Senator Tom Tillis führen alle Fragen nach den Chipexporten vor allem zu ihm. Alles deute auf Lutnick, erklärt er. Lutnicks Ministerium treffe offenbar eine Fehlentscheidung nach der anderen.",
-        "en": ""
+        "de": "Warum wächst die Wirtschaft? Der deutsche Staat investiert viel Geld in Straßen und Sicherheit. Außerdem verkaufen deutsche Firmen wieder mehr Produkte in das Ausland.",
+        "en": "Why is the economy growing? The German state is investing a lot of money in roads and security. In addition, German companies are selling more products abroad again."
       },
       {
-        "de": "Für die USA geht es um ihren Vorsprung bei Künstlicher Intelligenz und um die nationale Sicherheit. Gina Raimondo war Handelsministerin unter Ex-Präsident Joe Biden. Eine Regel aus ihrer Amtszeit sollte verhindern, dass leistungsstarke KI-Chips über Drittstaaten für China zugänglich werden, aber Lutnicks Ministerium stoppte ihre Umsetzung. Raimondo erklärt, \"Lutnick hat meine Exportkontrollen zurückgenommen und durch nichts ersetzt. So konnte China im KI-Wettlauf aufholen.\"",
-        "en": ""
+        "de": "Auch die Menschen in Deutschland möchten bald wieder mehr einkaufen. Das hilft vielen Geschäften und Unternehmen. Die Stimmung in der Wirtschaft wird deshalb langsam besser.",
+        "en": "People in Germany also want to shop more again soon. That helps many shops and businesses. The mood in the economy is therefore slowly improving."
       },
       {
-        "de": "Das US-Handelsministerium soll Warnungen vor der in den Nvidia-Skandal verwickelten Firma Megaspeed ignoriert haben. mehr",
-        "en": ""
+        "de": "Es gibt aber auch Probleme für die Zukunft. Die Bevölkerung in Deutschland wird immer älter. Deshalb gibt es bald weniger Menschen, die arbeiten können.",
+        "en": "However, there are also problems for the future. The population in Germany is getting older and older. That is why there will soon be fewer people who can work."
       },
       {
-        "de": "Im Mittelpunkt steht Megaspeed, der Rechenzentrumsbetreiber aus Singapur, dessen ehemalige Chefin Alice Huang eine Affäre mit Nvidia-Chef Jensen Huang hatte. US-Regierungsbeamte verdächtigen sie, Verbindungen zum chinesischen Geheimdienst zu haben.",
-        "en": ""
-      },
-      {
-        "de": "Schon 2024 leitete das US-Handelsministerium Ermittlungen gegen Megaspeed ein. Denn chinesische Firmen konnten über Megaspeed-Rechenzentren in Südostasien Nvidia-Chips aus der Ferne nutzen, deren Export nach China beschränkt war.",
-        "en": ""
+        "de": "Viele Firmen suchen schon heute dringend neue Fachkräfte. Die Arbeitslosigkeit sinkt vielleicht, aber der Mangel an Arbeitern bleibt groß. Auch zu viel Bürokratie macht den Firmen Probleme.",
+        "en": "Many companies are already urgently looking for new skilled workers today. Unemployment may drop, but the shortage of workers remains high. Too much bureaucracy also causes problems for companies."
       }
     ]
   },
   {
-    "id": "ausw-rtiges-amt-lage-in-syrien-stabilisiert-sich",
-    "title": "Auswärtiges Amt: Lage in Syrien stabilisiert sich",
-    "date": "2026-12-17",
-    "level": "A2",
-    "tag": "Nachrichten",
-    "desc": "Der Lagebericht des Auswärtigen Amtes geht von einer verbesserten Sicherheitslage in Syrien aus. Doch das vertrauliche P",
-    "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/investigativ/ndr/syrien-lagebericht-auswaertiges-amt-102.html",
-    "paragraphs": [
-      {
-        "de": "Das deutsche Auswärtige Amt hat einen neuen Bericht über Syrien geschrieben. Die deutsche Botschaft in Damaskus ist seit 2025 wieder geöffnet. Der Bericht zeigt: Die Lage im Land ist etwas stabiler, aber immer noch schwierig.",
-        "en": "The German Foreign Office has written a new report about Syria. The German embassy in Damascus has been open again since 2025. The report shows: The situation in the country is somewhat more stable, but still difficult."
-      },
-      {
-        "de": "Dieser Bericht ist sehr wichtig für Deutschland. Deutsche Ämter und Gerichte nutzen diese Informationen für Asylentscheidungen. Die Bundesregierung möchte den Schutzstatus von syrischen Flüchtlingen in Zukunft neu prüfen.",
-        "en": "This report is very important for Germany. German authorities and courts use this information for asylum decisions. The federal government wants to re-examine the protection status of Syrian refugees in the future."
-      },
-      {
-        "de": "Die syrische Regierung kontrolliert heute fast das ganze Land. Es gibt jetzt weniger Gewalt und weniger Tote als früher. Trotzdem gibt es noch bewaffnete Gruppen und gefährliche Konflikte.",
-        "en": "The Syrian government now controls almost the entire country. There is now less violence and fewer deaths than before. Nevertheless, there are still armed groups and dangerous conflicts."
-      },
-      {
-        "de": "Viele Menschen haben in Syrien weiterhin große Probleme mit ihren Rechten. Religiöse Minderheiten, Frauen und LGBTIQ-Personen werden oft diskriminiert oder bedroht. Zudem gibt es Berichte über unfaire Verhaftungen und Folter im Gefängnis.",
-        "en": "Many people in Syria continue to have major problems with their rights. Religious minorities, women, and LGBTIQ people are often discriminated against or threatened. In addition, there are reports of unfair arrests and torture in prison."
-      },
-      {
-        "de": "Das tägliche Leben für die Menschen ist extrem schwer. Fast 90 Prozent der Bevölkerung sind sehr arm und viele Häuser sind zerstört. Außerdem sind alte Minen und Bomben eine große Gefahr für Kinder und Arbeiter.",
-        "en": "Daily life for the people is extremely hard. Almost 90 percent of the population is very poor and many houses are destroyed. In addition, old mines and bombs are a great danger to children and workers."
-      }
-    ]
-  },
-  {
-    "id": "prominente-fordern-vorbereitung-von-afd-verbotsant",
-    "title": "Prominente fordern Vorbereitung von AfD-Verbotsantrag",
-    "date": "2026-12-17",
+    "id": "bundesrat-beschlie-t-plan-zur-pr-fung-eines-afd-ve",
+    "title": "Bundesrat beschließt Plan zur Prüfung eines AfD-Verbotsverfahrens",
+    "date": "2026-12-18",
     "level": "A2",
     "tag": "Inland",
-    "desc": "Der Bundesrat befasst sich morgen mit einer Initiative zur Prüfung der Voraussetzungen eines AfD-Verbotsantrags. Unterze",
+    "desc": "Der Bundesrat hat die Einrichtung einer Bund-Länder-Arbeitsgruppe zur Prüfung eines AfD-Verbotsverfahrens beschlossen. F",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/inland/innenpolitik/afd-verbot-antrag-102.html",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-pruefung-afd-verbotsverfahren-100.html",
     "paragraphs": [
       {
-        "de": "Viele bekannte Personen in Deutschland fordern ein Verbot der Partei AfD. Mehr als 100 Prominente und Gruppen haben einen Brief an die Politik geschrieben. Sie möchten, dass die Regierung sofort ein Verbotsverfahren vorbereitet.",
-        "en": "Many well-known people in Germany are demanding a ban on the AfD party. More than 100 celebrities and groups have written a letter to the government. They want the government to prepare a ban procedure immediately."
+        "de": "Der Bundesrat ist ein wichtiges politisches Organ in Deutschland. Die Mehrheit der deutschen Bundesländer hat einen neuen Beschluss gefasst. Eine Gruppe von Experten soll rechtliche Schritte gegen die Partei AfD prüfen.",
+        "en": "The Bundesrat is an important political body in Germany. The majority of the German federal states have passed a new resolution. A group of experts is to examine legal steps regarding the AfD party."
       },
       {
-        "de": "Zu den Unterzeichnern gehören zum Beispiel Luisa Neubauer und Daniel Brühl. Sie sagen, dass die AfD gegen das Grundgesetz arbeitet. Laut den Unterzeichnern gibt es dafür schon genug Beweise.",
-        "en": "The signers include, for example, Luisa Neubauer and Daniel Brühl. They say that the AfD works against the German constitution. According to the signers, there is already enough evidence for this."
+        "de": "Die Experten prüfen verschiedene Optionen. Sie prüfen zum Beispiel, ob man die AfD verbieten kann. Sie überlegen auch, ob die Partei kein staatliches Geld mehr bekommen soll.",
+        "en": "The experts are examining various options. For example, they are checking whether the AfD can be banned. They are also considering whether the party should no longer receive state funding."
       },
       {
-        "de": "Auch zehn deutsche Bundesländer wollen über die AfD sprechen. Sie möchten eine Arbeitsgruppe gründen und die Partei genau prüfen. Das Ergebnis dieser Prüfung soll aber erst im Jahr 2027 fertig sein.",
-        "en": "Ten German federal states also want to discuss the AfD. They want to set up a working group and examine the party closely. However, the result of this review is not expected until 2027."
+        "de": "Die Arbeitsgruppe untersucht noch weitere Themen. Sie prüft die Situation von AfD-Mitgliedern, die für den Staat arbeiten. Dazu gehören auch Sicherheitsüberprüfungen für diese Personen.",
+        "en": "The working group is also looking into other topics. It is examining the situation of AfD members who work for the state. This also includes security checks for these individuals."
       },
       {
-        "de": "Der CDU-Politiker Thorsten Frei sieht diese Pläne jedoch skeptisch. Er sagt, dass der Verfassungsschutz die Partei bereits beobachtet. Außerdem ist ein Parteiverbot vor Gericht sehr schwer durchzusetzen.",
-        "en": "CDU politician Thorsten Frei is skeptical of these plans, however. He says that the domestic intelligence agency is already monitoring the party. In addition, getting a party banned in court is very difficult."
+        "de": "Im Bundesrat gibt es insgesamt 16 Bundesländer. Zwölf Länder haben für den Vorschlag gestimmt. Zwei Bundesländer waren dagegen, und zwei Länder haben nicht mitgestimmt.",
+        "en": "There are 16 federal states in total in the Bundesrat. Twelve states voted in favor of the proposal. Two federal states were against it, and two states abstained."
       },
       {
-        "de": "Nur das Bundesverfassungsgericht darf in Deutschland eine Partei verbieten. Das Gericht hat so ein Verbot bisher erst zweimal entschieden. Ein neues Verfahren könnte deshalb viele Jahre dauern.",
-        "en": "Only the Federal Constitutional Court is allowed to ban a political party in Germany. The court has only issued such a ban twice so far. A new procedure could therefore take many years."
+        "de": "Daniel Günther ist Ministerpräsident von Schleswig-Holstein. Er sagte, dass die Politiker die Demokratie in Deutschland schützen müssen. In fünf Bundesländern gilt die AfD bereits als gesichert rechtsextrem.",
+        "en": "Daniel Günther is the state premier of Schleswig-Holstein. He said that politicians must protect democracy in Germany. In five federal states, the AfD is already classified as confirmed right-wing extremist."
       }
     ]
   },
   {
-    "id": "tiktok-soll-laut-eu-kommission-1-9-milliarden-euro",
-    "title": "TikTok soll laut EU-Kommission 1,9 Milliarden Euro Strafe zahlen",
-    "date": "2026-12-17",
+    "id": "nach-zugest-ndnissen-der-regierung-bundesrat-besch",
+    "title": "Nach Zugeständnissen der Regierung: Bundesrat beschließt Spritpreisdeckel",
+    "date": "2026-12-18",
     "level": "A2",
-    "tag": "Wirtschaft",
-    "desc": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße",
+    "tag": "Inland",
+    "desc": "Der Bundesrat hat dem Spritpreisdeckel zum neuen Jahr zugestimmt. Zuvor hatte die Bundesregierung den Ländern noch Zuges",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/wirtschaft/eu-strafe-tiktok-100.html",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-spritpreisdeckel-zustimmung-100.html",
     "paragraphs": [
       {
-        "de": "Die EU-Kommission hat gegen TikTok eine Geldstrafe von 1,9 Milliarden Euro verhängt. Die Social-Media-Plattform verstoße gegen das Gesetz über digitale Dienste, ihr süchtig machendes Design schade den Nutzern.",
+        "de": "Der Bundesrat hat einem neuen Spritpreisdeckel zugestimmt. Die neue Regelung gilt ab dem 6. Januar im neuen Jahr. Vor der Entscheidung haben die Bundesregierung und die Bundesländer lange diskutiert.",
+        "en": "The Bundesrat has approved a new fuel price cap. The new rule will apply from January 6 in the new year. Before the decision, the federal government and the federal states discussed the topic for a long time."
+      },
+      {
+        "de": "Die Bundesländer wollten eine gute Lösung ohne zu viel Bürokratie. Die Bundesregierung hat den Ländern wichtige Zugeständnisse gemacht. Deshalb konnte das Gesetz nun schnell und ohne Verzögerung starten.",
+        "en": "The federal states wanted a good solution without too much bureaucracy. The federal government made important concessions to the states. Therefore, the law could now start quickly and without delay."
+      },
+      {
+        "de": "Ende Dezember endet der alte Tankrabatt in Deutschland. Mit diesem Rabatt war Benzin fast 17 Cent billiger pro Liter. Ab Januar kann das Tanken deshalb an vielen Tankstellen wieder deutlich teurer werden.",
+        "en": "At the end of December, the old fuel discount ends in Germany. With this discount, petrol was almost 17 cents cheaper per litre. Starting in January, refuelling could therefore become significantly more expensive again at many petrol stations."
+      },
+      {
+        "de": "Der neue Spritpreisdeckel soll extrem hohe Preise an den Tankstellen stoppen. Er senkt die Preise aber nicht so stark wie der alte Tankrabatt. Die Wirtschaftsministerin betont, dass die Maßnahme nur für eine bestimmte Zeit gilt.",
+        "en": "The new fuel price cap is meant to stop extremely high prices at petrol stations. However, it does not reduce prices as much as the old fuel discount. The economy minister emphasizes that this measure is only temporary."
+      },
+      {
+        "de": "Einige Politiker finden die Hilfe jedoch nicht ausreichend. Sie befürchten trotzdem große Preissprünge beim Benzin. Vor allem Menschen auf dem Land müssen im neuen Jahr wohl mehr Geld bezahlen.",
+        "en": "However, some politicians feel that this support is not enough. They still fear large price jumps for petrol. Above all, people in rural areas will likely have to pay more money in the new year."
+      }
+    ]
+  },
+  {
+    "id": "marktbericht-dax-startet-gem-chlich-in-den-tag",
+    "title": "Marktbericht: DAX startet gemächlich in den Tag",
+    "date": "2026-12-18",
+    "level": "A2",
+    "tag": "Wirtschaft",
+    "desc": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus d",
+    "source": "tagesschau.de",
+    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-erholung-wall-street-100.html",
+    "paragraphs": [
+      {
+        "de": "Der große Verfallstag hat zum Handelsstart für keine Verwerfungen im DAX gesorgt. Der Trend zeigt leicht aufwärts. Aus der deutschen Konjunktur kommen dagegen trübe Nachrichten.",
         "en": ""
       },
       {
-        "de": "1,9 Milliarden Euro - es ist die höchste Strafe, die die EU-Kommission bisher im Rahmen der Regeln des Digital Services Act verhängt hat.",
+        "de": "Der DAX hat den Tag unaufgeregt beginnen lassen - mit einem Minus von 0,1 Prozent bei 25.159 Punkten startete der deutsche Leitindex nur hauchdünn unter dem Vortageskurs in den letzten Handelstag der Woche. Nach Eröffnung zeigt er dagegen eine positive Richtung und verzeichnet leichte Zugewinne.",
         "en": ""
       },
       {
-        "de": "Sie zielt auf das süchtig machende Design der Plattform, also die Möglichkeit des endlosen Scrollens, die automatische Wiedergabe von Videos, Push-Nachrichten in hoher Taktung und hochgradig personalisierte Feeds. Sie führen Nutzerinnen und Nutzer schnell in sogenannte rabbit holes - also zum Kaninchenbau-Effekt, der diese tief bis gefährlich tief in ein Thema zieht.",
+        "de": "Der Tag könnte allerdings noch Überraschungen bereithalten. Heute ist der große Verfallstag an der Börse, auch bekannt als Hexensabbat. An diesem Tag laufen gleichzeitig die drei Wetten auf künftige Kursentwicklungen von Aktien, Indizes und Futures aus.",
         "en": ""
       },
       {
-        "de": "TikTok tut laut einer Untersuchung der EU-Kommission zu wenig für den Schutz minderjähriger Nutzer. mehr",
+        "de": "Die Umsätze sind dadurch oft deutlich höher als an regulären Handelstagen. Und: Die Kurse können stärker ausschlagen als gewöhnlich - auch ohne, dass es nachrichtliche Anlässe braucht.",
         "en": ""
       },
       {
-        "de": "TikTok, so das Ergebnis der EU-Untersuchung, tue nicht genug, um diese Risiken einzudämmen. Das gelte für alle Nutzer, insbesondere für Minderjährige und besonders schutzbedürftige Personen. Damit verstößt die chinesische Plattform gegen die europäischen Digitalregeln - konkret gegen den Digital Services Act (DSA).",
+        "de": "Für Analysten geht es heute insbesondere darum, ob sich der deutsche Leitindex über der 25.000-Punkte-Marke stabilisiert. Der DAX hatte bereits am Vortag um 1,4 Prozent zugelegt und bei 25.175 geschlossen .",
         "en": ""
       },
       {
-        "de": "TikTok kündigte an, die Entscheidung vor Gericht anzufechten. Die Plattform warf der Kommission vor, deren Entscheidung beruhe eher auf politischen Gründen als auf objektiven Beweisen.",
+        "de": "Hält der DAX die 25.000 Punkte, könnte doch noch Hoffnung auf eine Jahresendrally in Richtung 25.800 Punkte bestehen, sagte Salah-Eddine Bouhmidi vom Broker IG. Auf Wochensicht könnte je nach Tagesverlauf Stand jetzt ein kleines Minus stehen.",
         "en": ""
       }
     ]
   },
   {
-    "id": "ifo-index-stimmung-in-der-wirtschaft-steigt-erneut",
-    "title": "Ifo-Index: Stimmung in der Wirtschaft steigt erneut leicht",
-    "date": "2026-12-17",
+    "id": "l-nder-antrag-im-bundesrat-zur-afd-dobrindt-legt-g",
+    "title": "Länder-Antrag im Bundesrat zur AfD: Dobrindt legt Gegenvorschlag vor",
+    "date": "2026-12-18",
     "level": "A2",
-    "tag": "Wirtschaft",
-    "desc": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum acht",
+    "tag": "Inland",
+    "desc": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/wirtschaft/konjunktur/ifo-geschaeftsklima-dezember-100.html",
+    "url": "https://www.tagesschau.de/inland/innenpolitik/bundesrat-afd-gegenvorschlag-dobrindt-100.html",
     "paragraphs": [
       {
-        "de": "In der deutschen Wirtschaft nimmt die Zuversicht zum Jahresende weiter zu. Die Stimmung hellte sich im Dezember zum achten Mal in Folge auf. Der ifo-Index erreichte den höchsten Stand seit Frühjahr 2023.",
+        "de": "Zehn Bundesländer wollen eine Arbeitsgruppe zum Umgang mit der AfD einsetzen. Innenminister Dobrindt schlägt stattdessen ein unabhängiges Richtergremium vor - ein Ansatz, der für deutliche Kritik sorgt.",
         "en": ""
       },
       {
-        "de": "Die Stimmung in der deutschen Wirtschaft hat sich im Dezember leicht verbessert. Das ifo-Geschäftsklima stieg um 0,1 Punkte auf 90,7 Punkte, wie das Münchner Forschungsinstitut mitteilte. Es war der achte Anstieg in Folge.",
+        "de": "Ein unabhängiges Expertengremium soll nach dem Willen von Bundesinnenminister Alexander Dobrindt künftig die Verfassungstreue einzelner Parteien begutachten. \"Die aktuelle politische Debatte zeigt, dass es an einem Verfahren fehlt, das Entwicklungen von Parteien außerhalb der Nachrichtendienste bewerten kann\", sagte der CSU-Politiker der Bild.",
         "en": ""
       },
       {
-        "de": "Das wichtigste deutsche Konjunkturbarometer hat damit den höchsten Stand seit dem Frühjahr 2023 erreicht. Der Anstieg blieb aber ein wenig hinter den Erwartungen zurück. Volkswirte hatten im Schnitt mit 90,8 Punkten gerechnet.",
+        "de": "Das Papier, das auch dem ARD-Hauptstadtstudio vorliegt, empfiehlt ein Gremium aus sechs hochrangigen Richtern. Bundesrat, Bundestag und Bundesregierung sollen demnach jeweils zwei der Mitglieder, die als Bundesrichter gearbeitet haben müssen, benennen dürfen. Das Gremium soll nicht weisungsgebunden sein.",
         "en": ""
       },
       {
-        "de": "\"Die Erholung der deutschen Wirtschaft bleibt zum Jahresausgang verhalten\", kommentierte ifo-Präsident Clemens Fuest das Ergebnis der monatlichen Umfrage unter 9.000 Unternehmen. Die befragten Firmen haben ihre aktuelle Lage positiver eingeschätzt; die Erwartungen an künftige Geschäfte waren jedoch etwas pessimistischer.",
+        "de": "Es wäre befugt, Auskünfte von Behörden und anderen Dienststellen zu erhalten und soll in begründeten Fällen das Verhalten von Parteien oder deren Teilgliederungen gegenüber der freiheitlich-demokratischen Grundordnung untersuchen und Bundestag, Bundesrat und Bundesregierung Stellungnahmen dazu vorlegen.",
         "en": ""
       },
       {
-        "de": "Volkswirte bewerten die Entwicklung verhalten positiv. \"Das ifo-Geschäftsklima hat Glück gehabt. Anders als der breitgefasste Einkaufsmanagerindex ist es im Dezember nicht eingebrochen, sondern hat ​sich auf dem erreichten ‌Niveau stabilisiert\", sagte der Chefvolkswirt der Commerzbank, Jörg Krämer.",
+        "de": "Eine Option bei den Beratungen der Bund-Länder-Arbeitsgruppe: Ein AfD-Verbotsverfahren. Was wären die Voraussetzungen? mehr",
         "en": ""
       },
       {
-        "de": "Das spräche für eine Fortsetzung der moderaten wirtschaftlichen Erholung im kommenden Jahr. Freilich hänge die Erholung vor allem ​an den stark steigenden Staatsausgaben. \"Dagegen haben die unter ramponierten Standortbedingungen leidenden Unternehmen ihre Ausrüstungsinvestitionen bis zuletzt zurückgefahren. Wir haben es mit keinem normalen Aufschwung zu tun\", so Krämer.",
+        "de": "Dobrindts Initiative ist ein Gegenvorschlag zu der von zehn Bundesländern angestrebten Bund-Länder-Kommission zur Prüfung eines möglichen AfD-Verbotsverfahrens . Dobrindt lehnt das Vorhaben der Länder ab.",
         "en": ""
       }
     ]
   },
   {
-    "id": "marktbericht-dax-startet-ber-25-000-punkten",
-    "title": "Marktbericht: DAX startet über 25.000 Punkten",
-    "date": "2026-12-17",
+    "id": "kongress-berstimmt-trumps-veto-bei-epstein-gesetz-",
+    "title": "Kongress überstimmt Trumps Veto bei Epstein-Gesetz - worum geht es?",
+    "date": "2026-12-18",
     "level": "A2",
-    "tag": "Wirtschaft",
-    "desc": "Der DAX startet mit deutlichem Plus in den Tag. Grund waren gute Halbleiter-Werte in den USA. Gute Nachrichten gibt es a",
+    "tag": "Ausland",
+    "desc": "Der Versuch, den Epstein-Skandal in den USA aufzuklären, geht in die nächste Runde - trotz der Versuche des US-Präsident",
     "source": "tagesschau.de",
-    "url": "https://www.tagesschau.de/wirtschaft/finanzen/marktberichte/marktbericht-ezb-zinsentscheid-konjunkturdaten-100.html",
+    "url": "https://www.tagesschau.de/ausland/amerika/trump-und-die-epsteinfiles-100.html",
     "paragraphs": [
       {
-        "de": "Der deutsche Aktienindex DAX startet heute sehr gut. Er steigt am Morgen wieder über die wichtige Marke von 25.000 Punkten. Am Tag davor hatte der DAX noch Punkte verloren.",
-        "en": "The German stock index DAX is starting very well today. In the morning, it rises again above the important mark of 25,000 points. On the previous day, the DAX had lost points."
+        "de": "In den USA gibt es ein neues Gesetz über den Kriminalfall von Jeffrey Epstein. Das Gesetz soll helfen, geheime Dokumente über den Fall zu veröffentlichen. Viele Menschen fordern seit langer Zeit mehr Klarheit und Gerechtigkeit.",
+        "en": "In the US, there is a new law about the criminal case of Jeffrey Epstein. The law is meant to help publish secret documents about the case. Many people have been demanding more clarity and justice for a long time."
       },
       {
-        "de": "Ein wichtiger Grund für diesen Erfolg sind gute Nachrichten aus den USA. Dort steigen die Kurse von Firmen, die Computerchips und Künstliche Intelligenz herstellen. Das macht vielen Anlegern an der Börse wieder Hoffnung.",
-        "en": "An important reason for this success is good news from the USA. Stock prices of companies that produce computer chips and artificial intelligence are rising there. This gives many stock market investors hope again."
+        "de": "US-Präsident Donald Trump war gegen dieses neue Gesetz. Er stoppte das Gesetz mit einem Veto, kurz vor dem Ende der Frist. Trump sagte, das Gesetz sei unklar und schütze die Opfer nicht gut genug.",
+        "en": "US President Donald Trump was against this new law. He stopped the law with a veto, shortly before the deadline ended. Trump said the law was unclear and did not protect the victims well enough."
       },
       {
-        "de": "Auch die deutsche Industrie meldet am Morgen gute Zahlen. Die Unternehmen haben im Oktober mehr Aufträge als im Vormonat bekommen. Die Metallindustrie wächst stark, aber die Autoindustrie hat weniger Erfolg.",
-        "en": "German industry also reported good figures in the morning. Companies received more orders in October than in the previous month. The metal industry is growing strongly, but the automotive industry is having less success."
+        "de": "Das Parlament der USA reagierte schnell und stimmte noch einmal ab. Fast alle Politiker aus beiden Parteien stimmten gegen Trumps Veto. Es gab eine sehr große Mehrheit im Senat und im Repräsentantenhaus.",
+        "en": "The US Congress reacted quickly and voted once again. Almost all politicians from both parties voted against Trump's veto. There was a very large majority in the Senate and in the House of Representatives."
       },
       {
-        "de": "Nicht alle Aktien steigen heute an der Börse. Die Aktien von Immobilienfirmen fallen, weil die Politik neue Regeln für Mieter plant. Auch die Aktie der Deutschen Börse verliert nach einem Gerichtsurteil in den USA.",
-        "en": "Not all stocks are rising on the stock market today. Shares of real estate companies are falling because politicians are planning new rules for tenants. The Deutsche Börse share is also losing after a court ruling in the USA."
+        "de": "Wegen der großen Mehrheit tritt das Gesetz jetzt trotzdem in Kraft. Das ist eine schwere politische Niederlage für den Präsidenten.",
+        "en": "Because of the large majority, the law is now taking effect anyway. This is a severe political defeat for the president."
       },
       {
-        "de": "Am Nachmittag warten viele Menschen auf die Europäische Zentralbank. Experten glauben, dass die Bank die Zinsen noch einmal erhöhen wird. Der Grund dafür ist die immer noch hohe Inflation in Europa.",
-        "en": "In the afternoon, many people are waiting for the European Central Bank. Experts believe that the bank will raise interest rates once again. The reason for this is the still high inflation in Europe."
+        "de": "Ermittler und Opfer dürfen nun viele geheime Akten lesen. Sie hoffen, dass die Justiz den großen Missbrauchs-Skandal endlich ganz aufklärt.",
+        "en": "Investigators and victims are now allowed to read many secret files. They hope that the justice system will finally fully resolve the major abuse scandal."
       }
     ]
   }
